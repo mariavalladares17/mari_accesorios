@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Completo - Mari Accesorios</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ESTILOS INTERNOS */
+        #catalogo-completo {
+            padding-top: 120px;
+        }
+        .tiktok-bg {
+            background-color: #000000;
+            color: white;
+        }
+        .facebook-bg {
+            background-color: #1877F2; /* Fondo Azul de Facebook */
+            color: white; /* Texto Blanco */
+        }
+        
+        /* ESTILOS GENERALES DE LOS ENLACES DE REDES SOCIALES */
+        .social-links {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            align-items: center;
+            margin-top: 100px;
+        }
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center; /* Alinea el contenido (logo + texto) horizontalmente */
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: bold;
+            width: 100%;
+            max-width: 300px;
+        }
+        
+        /* ESTILOS ESPECÍFICOS PARA EL LOGO DE TIKTOK */
+        .tiktok-logo {
+            height: 43px; /* <--- AQUÍ CONTROLAS EL TAMAÑO DE TIKTOK */
+            margin-right: 10px;
+            width: auto;
+        }
+
+        /* ESTILOS ESPECÍFICOS PARA EL LOGO DE FACEBOOK */
+        .facebook-logo {
+            height: 24px; /* <--- AQUÍ CONTROLAS EL TAMAÑO DE FACEBOOK */
+            margin-right: 10px;
+            width: auto;
+        }
+        
+        /* NOTA: Se eliminó la regla 'social-links img' para que las reglas específicas funcionen */
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo-link">
+                <img src="img/mari accesorios.jpeg" alt="Logo Mari Accesorios" class="logo">
+            </a>
+            
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="index.html#inicio">Inicio</a></li>
+                    <li><a href="#catalogo-completo">Catálogo</a></li> 
+                    <li><a href="index.html#sobre-nosotras">Sobre Nosotros</a></li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            
+            <div id="hamburger-icon">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="catalogo-completo" class="featured-products">
+            <div class="container">
+                <h2>Catálogo Completo de Accesorios</h2>
+                <p style="text-align: center; margin-bottom: 3rem;">Explora todos nuestros modelos disponibles. Haz clic en "Comprar" para enviar un mensaje directo a WhatsApp con el producto que te interesa.</p>
+                <div class="product-grid">
+                    
+                    <div class="product-card">
+                        <img src="img/case.jpg" alt="Case de Celular Personalizado">
+                        <h3>Cases para android y iphone</h3>
+                        <p>Diseños a la moda y máxima protección.</p>
+                        <a href="javascript:void(0)" class="cta-button-outline" onclick="comprarWhatsApp('Cases para android y iphone')">Comprar</a>
+                    </div>
+                    <div class="product-card">
+                        <img src="img/carteras woman.jpeg" alt="Cartera Elegante para Dama">
+                        <h3>Carteras de Dama</h3>
+                        <p>Espaciosas, funcionales y con estilo.</p>
+                        <a href="javascript:void(0)" class="cta-button-outline" onclick="comprarWhatsApp('Carteras de Dama')">Comprar</a>
+                    </div>
+                    <div class="product-card">
+                        <img src="img/men billetera.jpg" alt="Billetera de Cuero para Hombre">
+                        <h3>Billeteras de Hombre</h3>
+                        <p>Materiales duraderos y diseño minimalista.</p>
+                        <a href="javascript:void(0)" class="cta-button-outline" onclick="comprarWhatsApp('Billeteras de Hombre')">Comprar</a>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="img/audi.jpg" alt="Audífonos Inalámbricos">
+                        <h3>Audífonos air pro</h3>
+                        <p>Sonido de alta fidelidad y comodidad.</p>
+                        <a href="javascript:void(0)" class="cta-button-outline" onclick="comprarWhatsApp('Audífonos air pro')">Comprar</a>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="img/cargador.jpg" alt="Cargador tipo C">
+                        <h3>cargadores tipo c</h3>
+                        <p>Bueno para tu android y tambien le tenemoscargador para Iphone</p>
+                        <a href="javascript:void(0)" class="cta-button-outline" onclick="comprarWhatsApp('Cargador Tipo C')">Comprar</a>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="img/micro.jpg" alt="Tarjetas Micro SD">
+                        <h3>micro SD</h3>
+                        <p>Micro SD de 16, 32 y 64 GB</p>
+                        <a href="javascript:void(0)" class="cta-button-outline" onclick="comprarWhatsApp('Micro SD (16, 32 o 64 GB)')">Comprar</a>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact-section">
+            <div class="container">
+                <h2>¡Síguenos en Redes Sociales!</h2>
+                <p>Mira todo el catálogo de productos y entérate de las últimas novedades:</p>
+                <div class="social-links">
+                    <a href="https://www.tiktok.com/@mari.accesorios22?lang=es-419" target="_blank" class="social-button tiktok-bg">
+                        <img src="img/TIKTOK.png" alt="Icono de TikTok" class="tiktok-logo">
+                        Síguenos en TikTok
+                    </a>
+                    <a href="https://www.facebook.com/profile.php?id=61583123030273" target="_blank" class="social-button facebook-bg">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Icono de Facebook" class="facebook-logo">
+                        Visitar Nuestra Página de Facebook
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Mari Accesorios. Estilo y Funcionalidad.</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script> 
+</body>
+</html>

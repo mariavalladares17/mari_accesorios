@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirmar Pedido - Mari Accesorios</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+    <style>
+        /* Asegúrate de que --color-primary y --color-text-light estén definidos en style.css */
+        
+        .checkout-container {
+            /* Asegura que la caja esté centrada y visible bajo el header */
+            min-height: calc(100vh - 150px); /* 100% de la altura de la vista menos header y footer */
+            padding-top: 120px; /* Espacio para el header fijo */
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: center;
+            text-align: center;
+            background: var(--color-bg-light); /* Para que se vea bien sobre el fondo */
+        }
+        .checkout-box {
+            background: var(--color-text-light);
+            padding: 3rem 2rem;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            max-width: 550px;
+            width: 90%;
+            margin-bottom: 2rem;
+        }
+        .checkout-box h1 {
+            color: var(--color-primary);
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .checkout-box p {
+            font-size: 1.15rem;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+        .whatsapp-button {
+            background: #276b40; /* Color de WhatsApp - Verde */
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.8rem;
+            transition: all 0.3s ease;
+        }
+        .whatsapp-button:hover {
+            background: #128C7E;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        .whatsapp-button img {
+            height: 24px;
+            /* ¡HE ELIMINADO EL FILTRO: INVERT(1)! El icono se verá verde sobre el botón verde. */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo-link">
+                <img src="img/mari accesorios.jpeg" alt="Logo Mari Accesorios" class="logo">
+            </a>
+            
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="index.html#inicio">Inicio</a></li>
+                    <li><a href="index.html#productos">Catálogo</a></li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            
+            <div id="hamburger-icon"><span class="line"></span><span class="line"></span><span class="line"></span></div>
+        </div>
+    </header>
+
+    <main class="checkout-container">
+        <div class="checkout-box">
+            <h1>¡Ya casi es tuyo!</h1>
+            <p>Para **comprar y hacer tu pedido**, debes **contactarte con el vendedor**. Así confirmaremos la disponibilidad del producto y coordinaremos la entrega.</p>
+            
+            <p>Haz clic para iniciar tu chat:</p>
+
+            <a href="https://wa.me/50378181382?text=Hola,%20vi%20un%20producto%20en%20su%20web%20y%20quiero%20hacer%20un%20pedido%20de%20accesorios." target="_blank" class="whatsapp-button">
+                 <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Icon">
+                 Contactar al Vendedor por WhatsApp
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Mari Accesorios. Estilo y Funcionalidad.</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script> 
+</body>
+</html>
